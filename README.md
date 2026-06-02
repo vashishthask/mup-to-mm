@@ -1,6 +1,6 @@
 # mup-to-mm
 
-Convert MindMup `.mup` files to FreeMind/Freeplane `.mm` files — free, offline, no account needed.
+Converts MindMup maps into `.mm` format so you can keep using your mind maps without being locked into a paid tool. It is lightweight, open source, and built for easy migration.
 
 ## Why this exists
 
